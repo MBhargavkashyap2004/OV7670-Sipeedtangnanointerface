@@ -1,0 +1,138 @@
+[
+ {
+  "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+  "InstLine" : 3,
+  "InstName" : "top_module",
+  "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "top_module",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+    "InstLine" : 165,
+    "InstName" : "dvi_inst",
+    "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/dvi_tx/dvi_tx.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "DVI_TX_Top"
+   },
+   {
+    "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+    "InstLine" : 182,
+    "InstName" : "sdram_inst",
+    "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/sdram_controller_hs/sdram_controller_hs.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "SDRAM_Controller_HS_Top"
+   },
+   {
+    "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+    "InstLine" : 55,
+    "InstName" : "pll_sys",
+    "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/dvi_serial_clk.v",
+    "ModuleLine" : 150,
+    "ModuleName" : "Gowin_rPLL1"
+   },
+   {
+    "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+    "InstLine" : 63,
+    "InstName" : "pll_cam",
+    "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/serial_clk.v",
+    "ModuleLine" : 81,
+    "ModuleName" : "Gowin_rPLL2"
+   },
+   {
+    "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+    "InstLine" : 98,
+    "InstName" : "cam_inst",
+    "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/camera_interface.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "camera_interface",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/camera_interface.v",
+      "InstLine" : 339,
+      "InstName" : "m0",
+      "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/i2c_top.v",
+      "ModuleLine" : 3,
+      "ModuleName" : "i2c_top"
+     },
+     {
+      "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/camera_interface.v",
+      "InstLine" : 363,
+      "InstName" : "m3",
+      "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/debounce_expilcit.v",
+      "ModuleLine" : 3,
+      "ModuleName" : "debounce_explicit"
+     },
+     {
+      "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/camera_interface.v",
+      "InstLine" : 370,
+      "InstName" : "m4",
+      "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/debounce_expilcit.v",
+      "ModuleLine" : 3,
+      "ModuleName" : "debounce_explicit"
+     },
+     {
+      "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/camera_interface.v",
+      "InstLine" : 377,
+      "InstName" : "m5",
+      "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/debounce_expilcit.v",
+      "ModuleLine" : 3,
+      "ModuleName" : "debounce_explicit"
+     },
+     {
+      "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/camera_interface.v",
+      "InstLine" : 384,
+      "InstName" : "m6",
+      "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/debounce_expilcit.v",
+      "ModuleLine" : 3,
+      "ModuleName" : "debounce_explicit"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+    "InstLine" : 121,
+    "InstName" : "cam_to_sdram_fifo",
+    "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/asyn_fifo.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "asyn_fifo",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/asyn_fifo.v",
+      "InstLine" : 126,
+      "InstName" : "m0",
+      "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/asyn_fifo.v",
+      "ModuleLine" : 142,
+      "ModuleName" : "dual_port_sync"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+    "InstLine" : 139,
+    "InstName" : "sdram_to_dvi_fifo",
+    "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/asyn_fifo.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "asyn_fifo",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/asyn_fifo.v",
+      "InstLine" : 126,
+      "InstName" : "m0",
+      "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/asyn_fifo.v",
+      "ModuleLine" : 142,
+      "ModuleName" : "dual_port_sync"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+    "InstLine" : 154,
+    "InstName" : "timing_gen",
+    "ModuleFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/vga_core.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "vga_core"
+   }
+  ]
+ }
+]

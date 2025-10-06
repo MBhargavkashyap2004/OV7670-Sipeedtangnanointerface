@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top_module" Register="239" Alu="84" Lut="537" T_Register="636(239)" T_Alu="185(84)" T_Lut="1457(537)" T_Bsram="2(0)">
+ <SubModule name="pll_sys"/>
+ <SubModule name="pll_cam"/>
+ <SubModule name="cam_inst" Register="92" Alu="7" Lut="375" T_Register="213(92)" T_Alu="7(7)" T_Lut="620(375)">
+  <SubModule name="m0" Register="29" Lut="78" T_Register="29(29)" T_Lut="78(78)"/>
+  <SubModule name="m3" Register="23" Lut="41" T_Register="23(23)" T_Lut="41(41)"/>
+  <SubModule name="m4" Register="23" Lut="40" T_Register="23(23)" T_Lut="40(40)"/>
+  <SubModule name="m5" Register="23" Lut="41" T_Register="23(23)" T_Lut="41(41)"/>
+  <SubModule name="m6" Register="23" Lut="45" T_Register="23(23)" T_Lut="45(45)"/>
+ </SubModule>
+ <SubModule name="cam_to_sdram_fifo" Register="89" Alu="52" Lut="118" T_Register="89(89)" T_Alu="52(52)" T_Lut="118(118)" T_Bsram="1(0)">
+  <SubModule name="m0" Bsram="1" T_Bsram="1(1)"/>
+ </SubModule>
+ <SubModule name="sdram_to_dvi_fifo" Register="69" Alu="42" Lut="131" T_Register="69(69)" T_Alu="42(42)" T_Lut="131(131)" T_Bsram="1(0)">
+  <SubModule name="m0" Bsram="1" T_Bsram="1(1)"/>
+ </SubModule>
+ <SubModule name="timing_gen" Register="26" Lut="51" T_Register="26(26)" T_Lut="51(51)"/>
+</Module>

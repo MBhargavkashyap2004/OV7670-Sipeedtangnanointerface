@@ -1,0 +1,57 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\asyn_fifo.v'
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\camera_interface.v'
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\debounce_expilcit.v'
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\dvi_serial_clk.v'
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\dvi_tx\dvi_tx.v'
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\i2c_top.v'
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\sdram_controller_hs\sdram_controller_hs.v'
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\serial_clk.v'
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\top_module.v'
+Analyzing Verilog file 'C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\vga_core.v'
+Compiling module 'top_module'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\top_module.v":3)
+Compiling module 'Gowin_rPLL1'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\dvi_serial_clk.v":150)
+Compiling module 'Gowin_rPLL2'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\serial_clk.v":81)
+Compiling module 'camera_interface'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\camera_interface.v":3)
+Extracting RAM for identifier 'message'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\camera_interface.v":58)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\camera_interface.v":280)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\camera_interface.v":290)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\camera_interface.v":300)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\camera_interface.v":309)
+Compiling module 'i2c_top'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\i2c_top.v":3)
+WARN  (EX3791) : Expression size 10 truncated to fit in target size 9("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\i2c_top.v":92)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 4("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\i2c_top.v":130)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 4("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\i2c_top.v":161)
+Compiling module 'debounce_explicit'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\debounce_expilcit.v":3)
+WARN  (EX3791) : Expression size 22 truncated to fit in target size 21("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\debounce_expilcit.v":88)
+Compiling module 'asyn_fifo(DATA_WIDTH=16,FIFO_DEPTH_WIDTH=10)'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\asyn_fifo.v":3)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 10("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\asyn_fifo.v":72)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 10("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\asyn_fifo.v":103)
+Compiling module 'dual_port_sync(ADDR_WIDTH=10,DATA_WIDTH=16)'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\asyn_fifo.v":142)
+Extracting RAM for identifier 'ram'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\asyn_fifo.v":156)
+Compiling module 'vga_core'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\vga_core.v":3)
+Compiling module '**'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\dvi_tx\dvi_tx.v":1088)
+Compiling module '**'("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\sdram_controller_hs\sdram_controller_hs.v":1277)
+WARN  (EX3791) : Expression size 25 truncated to fit in target size 24("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\top_module.v":234)
+WARN  (EX3791) : Expression size 25 truncated to fit in target size 24("C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\src\top_module.v":246)
+NOTE  (EX0101) : Current top module is "top_module"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\impl\gwsynthesis\cam_interface.vg" completed
+[100%] Generate report file "C:\Users\Bhargav M\OneDrive\Desktop\FPGA_Accelerator\src\cam_interface\impl\gwsynthesis\cam_interface_syn.rpt.html" completed
+GowinSynthesis finish

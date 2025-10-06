@@ -1,0 +1,53 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/asyn_fifo.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/camera_interface.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/debounce_expilcit.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/dvi_serial_clk.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/dvi_tx/dvi_tx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/i2c_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/sdram_controller_hs/sdram_controller_hs.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/serial_clk.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/top_module.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/src/vga_core.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/Bhargav M/OneDrive/Desktop/FPGA_Accelerator/src/cam_interface/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}
